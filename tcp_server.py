@@ -89,6 +89,7 @@ def start_server():
 # sudo update-alternatives --config java
 # ->ASTA IN TERMINAL. APOI: 
 # ./mvnw clean mn:run -P local
+# pip3 install pyspark==3.2.4
 
 
 if __name__ == "__main__":
